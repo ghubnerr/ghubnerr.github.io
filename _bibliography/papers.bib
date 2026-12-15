@@ -3,6 +3,71 @@
 
 @string{aps = {American Physical Society,}}
 
+@inproceedings{bhathal2026surge,
+  bibtex_show={true},
+  title={SURGE: Sparse Update Routing via Gated Entropy for Efficient Active Distillation},
+  author={Bhathal, Tanvir and Shen, Allen and Lucchesi, Gabriel and Zhou, Dylan and Lakshmanan, Karthik},
+  booktitle={NeurIPS 2026 Workshop on Mathematical Reasoning and AI (MATH-AI)},
+  year={2026},
+  url={https://openreview.net/forum?id=hmsv4r841w},
+  html={https://openreview.net/forum?id=hmsv4r841w},
+  pdf={https://openreview.net/pdf?id=hmsv4r841w},
+  selected={true},
+  abbr={MATH-AI},
+  note={Sparse entropy-gated on-policy distillation: supervise only uncertain tokens on weak steps, cutting teacher FLOPs while closing more of the teacher–student gap.},
+  abstract={On-policy distillation (OPD) is widely used to transfer capabilities from large teacher language models to smaller student models. However, supervising every token incurs substantial computational cost without distinguishing where guidance is truly needed and can induce unnecessary updates that disrupt existing student capabilities. To address these limitations, we introduce SURGE, an active distillation framework that provides selective control over student adaptation and knowledge transfer by using two separate gating mechanisms for updates. A token gate applies teacher supervision only at high-entropy positions, while a step gate forces updates to remain inside low-scoring generation steps. Additionally, a decoupled KL objective is used to apply updates selectively on such active tokens while retaining regularization toward a frozen reference student over the entire sequence. Across the evaluated reasoning, scientific knowledge, and hate speech tasks, SURGE achieves the highest reported accuracy among the compared baselines. When distilling Gemma4-31B into Gemma4-E4B, SURGE improves over the base student by a relative 8.61% on average and achieves a mean recovery of 40.93% of the initial teacher–student accuracy gap. Relative to OPD, estimated distillation FLOPs fall by 49.89% on average, and the share of that gap SURGE closes is 66.60% larger. Average response length falls by 45.21%, while the mean format-failure rate falls by 24.78% relative to OPD. Finally, we assess the generalization of our method by distilling Qwen3.5-122B-A10B into Qwen3.5-2B on these benchmarks, also noting improvements across accuracy and training FLOPs.}
+}
+
+@inproceedings{naghichetty2026adapt,
+  bibtex_show={true},
+  title={Adapt, Merge, Validate: Zero-Replay Continual Learning for Multi-Policy Safety Classifiers},
+  author={Naghichetty Kishore Kumar, Vamsi Krishna and Shivaprasad, Sanal and Kulshreshtha, Apoorv and Shih, Matthew and Mohanty, Vishal and Lucchesi, Gabriel H{\"u}bner},
+  booktitle={NeurIPS 2026 Workshop on Continual Learning in the Era of Foundation Models and Embodied Agents (CL4FMAgents)},
+  year={2026},
+  url={https://neurips.cc/virtual/2026/loc/sydney/170490},
+  html={https://neurips.cc/virtual/2026/loc/sydney/170490},
+  selected={true},
+  abbr={CL4FMAgents},
+  award={true},
+  award_name={Oral},
+  note={Zero-replay continual updates for multi-policy safety classifiers: fine-tune on new data, merge with the prior checkpoint, and validate per-policy operating points. Oral presentation.},
+  abstract={Production content-safety classifiers must be updated continually as inputs drift and policies evolve, yet after every update the model must perform well on every policy (in our study, we track recall at a fixed precision for individual policies). The standard remedies, e.g., retraining from scratch on the augmented data pool or fine-tuning with a replay buffer of old data, tie every update to a training job and to persisting sensitive user data, which carries compliance and privacy requirements. They also scale poorly: as pools grow, a fixed buffer covers little of the original distribution, and every adjustment of the data mix costs another full training run. We study a compute-efficient alternative for multi-headed safety classifiers based on a Gemma-3 encoder: the model is fine-tuned only on the new data, and its weights are interpolated with the previous model. Training uses only the new data, so no prior data is retained. Performance on existing datasets is maintained by merging with the previous checkpoint. The trade-off between new and existing datasets is tuned using a single coefficient chosen after training. We benchmark this method against replay-based fine-tuning across different buffer sizes. On the three shifts we studied, the outcome depends on the type of shift. On boundary shifts, the selected merge outperforms replay-based fine-tuning across all buffer sizes. On distributional shifts (i.e., novel inputs), replay-based fine-tuning performs better but exhibits an erratic frontier across buffer sizes; in contrast, pre-merge checkpoint averaging provides a consistently stable trade-off curve. The coefficient for the optimal merge differs across different shifts and must be empirically chosen. We also demonstrate that adapting to one distribution at a time and merging sequentially outperforms learning the two distributions jointly. Across sequential merges, we show that operating-point recall degrades at a rate governed by the strictness of per-policy precision targets. This yields a simple rule: merge while performance per policy stays above its threshold, and retrain when one falls below. Because each update reduces to one fine-tune, one coefficient, and one threshold determination, we implement the loop as a long-running, stateful agent running autonomously between two human sign-off gates, one before data generation and one before the final model is chosen.}
+}
+
+@article{chen2026heirloom,
+  bibtex_show={true},
+  title={Heirloom: Carrying a Phone's Personalization Across Base-Model Generations},
+  author={Chen, Zhuomin and Ni, Jingchao and Dong, Qingkai and Zheng, Xu and Lucchesi, Gabriel H{\"u}bner and Sha, Mo and Cheng, Wei and Luo, Dongsheng},
+  journal={arXiv preprint arXiv:2611.00650},
+  year={2026},
+  eprint={2611.00650},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  arxiv={2611.00650},
+  url={https://arxiv.org/abs/2611.00650},
+  html={https://arxiv.org/pdf/2611.00650},
+  pdf={https://arxiv.org/pdf/2611.00650},
+  selected={true},
+  abbr={arXiv},
+  note={On-device transfer of personal LoRA adapters across phone base-model upgrades without retaining user labels—using the old personal model as a teacher.},
+  abstract={On-device language models can learn a user's preferences through adapters trained on private data. However, a base-model upgrade may change the layers or vocabulary, leaving the personal adapter incompatible. Replacing it with a non-personal adapter loses much of the personalization, while retraining requires retaining the user's labeled history. We present Heirloom, a system that transfers a personal adapter to a new base model on the phone without retaining labels. Heirloom uses the old personal model as a teacher, collecting its predictions on stored unlabeled inputs, vendor-provided prompts, or prompts generated by the new base. It then unloads the old base and trains an adapter for the new model to match those predictions, keeping only one base model in memory at a time. We evaluate Heirloom across three generation upgrades from two model families, an architecture-preserving refresh, and three personalization tasks. On movie tagging, migration from stored inputs maintains pre-upgrade accuracy and differs from labeled retraining by at most 1.7 percentage points across the three upgrades. On a phone's neural processing unit (NPU), a fixed-length migration for the 4B upgrade takes 38 minutes and consumes 20% of the battery end to end, making the stored-input setting feasible during overnight charging.}
+}
+
+@article{chen2026knowledge,
+  bibtex_show={true},
+  title={Where Does Knowledge Live? Representational, Causal, and Editable Localization in Language Models: A Survey},
+  author={Chen, Zhuomin and Lucchesi, Gabriel and Dong, Qingkai and Xu, Zhenyu and Zheng, Xu and Chen, Yong and Sha, Mo and Cheng, Wei and Ni, Jingchao and Luo, Dongsheng},
+  journal={Preprints},
+  year={2026},
+  doi={10.20944/preprints202608.1605.v1},
+  url={https://doi.org/10.20944/preprints202608.1605.v1},
+  html={https://www.preprints.org/manuscript/202608.1605/v1},
+  selected={true},
+  abbr={Preprints},
+  note={Survey that disentangles representational, causal, and editable localization of knowledge in language models—and why those notions often disagree.},
+  abstract={Large language models acquire substantial factual and procedural knowledge when trained on large datasets. A growing body of work is concerned with understanding, modifying, and auditing this knowledge. Many of these works explore the localization of knowledge: whether a fact, skill, or competence associated with a task is localized in a small set of parameters within the model or distributed across them. There is a mixed perspective regarding the state of the art. Some studies identify compact representational or causal localization of facts, including mid-layer feed-forward modules and knowledge neurons, while others show that restricting the parameter updates allows one to change factual associations. Causal tracing scores can fail to accurately locate the best edit site, and superposition can make individual neurons polysemantic, so localization does not have to align with any isolated units. We believe that part of this disagreement is definitional. The question ``Is knowledge localized?'' conflates three distinct properties. Representational localization is whether knowledge can be retrieved from a restricted number of representational units; causal localization is whether interventions on a restricted set of units will affect the behavior; and editable localization is whether a restricted region of the model's native parameters can be changed to affect the knowledge. In this survey, we aim to disambiguate the existing works based on the kind of evidence they actually present and show that the evidence available is uneven in its distribution across the three pairwise relations. We also provide a measurement checklist for describing a localization claim in terms of the notion, units, representation system, and measurement procedure, along with a research program toward a cohesive, representation-inclusive account of the localization of knowledge.}
+}
+
 @article{chen2025signals,
   bibtex_show={true},
   title={From Signals to Semantics: A Survey on Time Series Explainability through a Human-Cognitive Lens},

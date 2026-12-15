@@ -15,7 +15,7 @@ icon: 🪼 # the emoji used as the favicon (alternatively, provide image name in
 
 url: https://ghubner.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
-last_updated: December 2nd, 2025 # set to true if you want to display last updated in the footer
+last_updated: December 14th, 2026 # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
 
@@ -257,7 +257,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Lucchesi]
-  first_name: [Gabriel, G.]
+  first_name: [Gabriel, G., Gabriel Hübner, Gabriel H{\"u}bner]
 
   style: apa
   locale: en

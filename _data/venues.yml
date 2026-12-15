@@ -1,3 +1,23 @@
 "JACM":
   url: https://dl.acm.org/journal/csur
   color: "#b1063a"
+
+"MATH-AI":
+  url: https://openreview.net/group?id=NeurIPS.cc/2026/Workshop/MATH-AI
+  color: "#0b5fff"
+
+"CL4FMAgents":
+  url: https://neurips26-cl4fmagents.github.io/
+  color: "#0f766e"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+
+"Preprints":
+  url: https://www.preprints.org/
+  color: "#4b5563"
+
+"TechRxiv":
+  url: https://www.techrxiv.org/
+  color: "#00629b"
