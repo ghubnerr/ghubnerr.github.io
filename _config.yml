@@ -257,7 +257,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Lucchesi]
-  first_name: [Gabriel, G., Gabriel Hübner, Gabriel H{\"u}bner]
+  first_name: [Gabriel, G., "Gabriel Hübner"]
 
   style: apa
   locale: en
