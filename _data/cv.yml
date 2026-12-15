@@ -2,7 +2,7 @@
   type: map
   contents:
     - name: Full Name
-      value: Gabriel Lucchesi
+      value: Gabriel Hübner
     - name: Email
       value: ghubner@google.com
     - name: Website
@@ -79,7 +79,7 @@
 - title: Selected Publications
   type: list
   contents:
-    - "[1] From Signals to Semantics: A Survey on Time Series Explainability through a Human‑Cognitive Lens (with Zhuomin Chen, Gabriel Lucchesi, and others), under review at the Journal of the ACM (JACM), 2025."
+    - "[1] From Signals to Semantics: A Survey on Time Series Explainability through a Human‑Cognitive Lens (with Zhuomin Chen, Gabriel H. Lucchesi, and others), under review at the Journal of the ACM (JACM), 2025."
 
 - title: Selected Oral Presentations
   type: time_table
