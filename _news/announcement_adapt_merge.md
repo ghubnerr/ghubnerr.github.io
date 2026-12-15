@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our [paper](https://neurips.cc/virtual/2026/loc/sydney/170490) on weight-merging of safety classifiers for continual learning has been accepted to NeurIPS 2026 CL4FMAgents (oral)!
+Our [paper](https://neurips.cc/virtual/2026/loc/sydney/170490) on weight-merging of safety classifiers for continual learning has been accepted to a NeurIPS Workshop (oral)!
