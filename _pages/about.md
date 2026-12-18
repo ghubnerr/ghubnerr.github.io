@@ -81,7 +81,7 @@ I'm originally from Brasília, Brazil; and I love to learn new languages (curren
 ## education
 
 <div class="row section-row">
-  <div class="col-md-12" style="padding-left: 40px;">
+  <div class="col-md-9 offset-md-3" style="padding-left: 40px;">
     <ul style="list-style: none; padding-left: 0;">
       <li><strong>Georgia Institute of Technology</strong><br>
       M.S. in Computer Science (OMSCS)<br>
