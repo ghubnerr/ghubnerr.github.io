@@ -51,6 +51,12 @@ ninja.data = [{
           section: "News",},{id: "news-i-ve-returned-to-google-as-a-machine-learning-engineer-on-youtube",
           title: 'I’ve returned to Google as a Machine Learning Engineer on YouTube!',
           description: "",
+          section: "News",},{id: "news-our-paper-on-compute-efficient-on-policy-distillation-has-been-accepted-to-a-neurips-workshop",
+          title: 'Our paper on compute-efficient on-policy distillation has been accepted to a NeurIPS Workshop!...',
+          description: "",
+          section: "News",},{id: "news-our-paper-on-weight-merging-of-safety-classifiers-for-continual-learning-has-been-accepted-to-a-neurips-workshop-oral",
+          title: 'Our paper on weight-merging of safety classifiers for continual learning has been accepted...',
+          description: "",
           section: "News",},{
         id: 'social-github',
         title: 'GitHub',
@@ -71,6 +77,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://orcid.org/0009-0008-5342-1219", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=06CotDcAAAAJ", "_blank");
         },
       },{
         id: 'social-x',
