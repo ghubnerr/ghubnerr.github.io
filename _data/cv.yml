@@ -20,10 +20,10 @@
   type: time_table
   contents:
     - title: Georgia Institute of Technology
-      institution: Master of Science in Computer Science (OMSCS)
+      institution: Master of Science in Computer Science (OMSCS), Remote
       year: Starting Jan. 2027
       description:
-        - Online Master of Science in Computer Science, incoming Spring 2027.
+        - Remote Master of Science in Computer Science, incoming Spring 2027.
         - Focus on computational perception and robotics.
     - title: Florida International University, Honors College
       institution: Bachelor of Science in Computer Science
@@ -64,6 +64,23 @@
         - Created a judging system in Streamlit for sponsors, automating scoring on submissions.
         - Reduced judging latency via optimized database operations and visualization of project submissions.
 
+- title: Selected Publications
+  type: list
+  contents:
+    - "[1] SURGE: Sparse Update Routing via Gated Entropy for Efficient Active Distillation (Bhathal, Shen, Gabriel H. Lucchesi, Zhou, and Lakshmanan), NeurIPS MATH-AI Workshop, 2026. [OpenReview](https://openreview.net/forum?id=hmsv4r841w)"
+    - "[2] Adapt, Merge, Validate: Zero-Replay Continual Learning for Multi-Policy Safety Classifiers (Naghichetty, Shivaprasad, Kulshreshtha, Shih, Mohanty, and Gabriel H. Lucchesi), NeurIPS CL4FMAgents Workshop, Oral, 2026. [NeurIPS](https://neurips.cc/virtual/2026/loc/sydney/170490)"
+    - "[3] Heirloom: Carrying a Phone's Personalization Across Base-Model Generations (Chen, Ni, Dong, Zheng, Gabriel H. Lucchesi, and others), arXiv, 2026. [arXiv](https://arxiv.org/abs/2611.00650)"
+    - "[4] From Signals to Semantics: A Survey on Time Series Explainability through a Human‑Cognitive Lens (with Zhuomin Chen, Gabriel H. Lucchesi, and others), under review at the Journal of the ACM (JACM), 2025. [TechRxiv](https://www.techrxiv.org/users/1011574/articles/1371688-from-signals-to-semantics-a-survey-on-time-series-explainability-through-a-human-cognitive-lens?commit=ee88b7ae4f6163e44d7e28e1342d7c6b36bb7ef6)"
+
+- title: Selected Oral Presentations
+  type: time_table
+  contents:
+    - title: National Conference for Undergraduate Research
+      institution: Opening the Black Box – Explainability and Introspection in Deep Reinforcement Learning
+      year: Apr. 2024
+      description:
+        - Oral presentation on explainability techniques for deep RL agents. [Proceedings](https://www.cur.org/wp-content/uploads/2024/07/NCUR-2024-Proceedings-7.31.24.pdf)
+
 - title: Research
   type: time_table
   contents:
@@ -81,23 +98,6 @@
         - Applied attribution algorithms for explainable AI in agent‑based deep RL systems under Sumit Kumar Jha, Ph.D.
         - Trained a lunar lander agent in a Box2D environment using Deep Deterministic Policy Gradients.
         - Used PyTorch Captum and integrated gradients to visualize agent attributions via a Hugging Face Space.
-
-- title: Selected Publications
-  type: list
-  contents:
-    - "[1] SURGE: Sparse Update Routing via Gated Entropy for Efficient Active Distillation (Bhathal, Shen, Gabriel H. Lucchesi, Zhou, and Lakshmanan), NeurIPS Workshop, 2026."
-    - "[2] Adapt, Merge, Validate: Zero-Replay Continual Learning for Multi-Policy Safety Classifiers (Naghichetty, Shivaprasad, Kulshreshtha, Shih, Mohanty, and Gabriel H. Lucchesi), NeurIPS Workshop, Oral, 2026."
-    - "[3] Heirloom: Carrying a Phone's Personalization Across Base-Model Generations (Chen, Ni, Dong, Zheng, Gabriel H. Lucchesi, and others), arXiv, 2026."
-    - "[4] From Signals to Semantics: A Survey on Time Series Explainability through a Human‑Cognitive Lens (with Zhuomin Chen, Gabriel H. Lucchesi, and others), under review at the Journal of the ACM (JACM), 2025."
-
-- title: Selected Oral Presentations
-  type: time_table
-  contents:
-    - title: National Conference for Undergraduate Research
-      institution: Opening the Black Box – Explainability and Introspection in Deep Reinforcement Learning
-      year: Apr. 2024
-      description:
-        - Oral presentation on explainability techniques for deep RL agents.
 
 - title: Teaching
   type: time_table

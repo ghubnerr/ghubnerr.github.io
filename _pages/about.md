@@ -88,6 +88,7 @@ I'm originally from Brasília, Brazil; and I love to learn new languages (curren
     <ul style="list-style: none; padding-left: 0;">
       <li><strong>Georgia Institute of Technology</strong><br>
       M.S. in Computer Science (OMSCS)<br>
+      Remote<br>
       Starting Jan. 2027<br>
       Computational perception and robotics</li>
     </ul>

@@ -150,7 +150,7 @@
   "education": [
     {
       "institution": "Georgia Institute of Technology",
-      "location": "Atlanta, GA",
+      "location": "Remote",
       "url": "https://omscs.gatech.edu/",
       "area": "Master of Science in Computer Science (OMSCS), computational perception and robotics",
       "studyType": "M.S. in Computer Science",
@@ -203,14 +203,14 @@
   "publications": [
     {
       "name": "SURGE: Sparse Update Routing via Gated Entropy for Efficient Active Distillation",
-      "publisher": "NeurIPS Workshop",
+      "publisher": "NeurIPS MATH-AI Workshop",
       "releaseDate": "2026-01-01",
       "url": "https://openreview.net/forum?id=hmsv4r841w",
       "summary": "Reducing the FLOPs of OPD by only fine-tuning on the tokens that matter."
     },
     {
       "name": "Adapt, Merge, Validate: Zero-Replay Continual Learning for Multi-Policy Safety Classifiers",
-      "publisher": "NeurIPS Workshop",
+      "publisher": "NeurIPS CL4FMAgents Workshop",
       "releaseDate": "2026-01-01",
       "url": "https://neurips.cc/virtual/2026/loc/sydney/170490",
       "summary": "Study on weight-merging safety classifiers. Oral presentation."
@@ -226,7 +226,7 @@
       "name": "From Signals to Semantics: A Survey on Time Series Explainability through a Human-Cognitive Lens",
       "publisher": "Journal of the ACM (under review)",
       "releaseDate": "2025-01-01",
-      "url": "",
+      "url": "https://www.techrxiv.org/users/1011574/articles/1371688-from-signals-to-semantics-a-survey-on-time-series-explainability-through-a-human-cognitive-lens?commit=ee88b7ae4f6163e44d7e28e1342d7c6b36bb7ef6",
       "summary": "Survey paper on time series explainability methods evaluated through a human-cognitive lens, co-authored with collaborators at multiple institutions."
     }
   ],
