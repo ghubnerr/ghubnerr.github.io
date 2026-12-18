@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi there! This is Gabriel Hübner. I'm a recent CS graduate from Florida International University. My interests span multimodality, reinforcement learning, explainability, and language model reasoning.
+Hi there! This is Gabriel Hübner. I'm a recent CS graduate from Florida International University, and I'll start Georgia Tech's OMSCS program in Spring 2027 with a focus on computational perception and robotics. My interests span multimodality, reinforcement learning, explainability, and language model reasoning.
 Previously, I've interned at Google and Nvidia, working across LLM post-training and infrastructure for robotics. I've also worked with [Prof. Sumit Jha](https://sumitkumarjha.com) to study vision-language-action (VLA) models for embodied tasks.
 
 I'm originally from Brasília, Brazil; and I love to learn new languages (currently speak: 🇧🇷🇺🇸🇫🇷🇪🇸, learning: 🇨🇳🇩🇪)! On the side, I also teach [lectures in ML](/teaching) for students at FIU.
@@ -79,6 +79,17 @@ I'm originally from Brasília, Brazil; and I love to learn new languages (curren
 </div>
 
 ## education
+
+<div class="row section-row">
+  <div class="col-md-12" style="padding-left: 40px;">
+    <ul style="list-style: none; padding-left: 0;">
+      <li><strong>Georgia Institute of Technology</strong><br>
+      M.S. in Computer Science (OMSCS)<br>
+      Starting Jan. 2027<br>
+      Computational perception and robotics</li>
+    </ul>
+  </div>
+</div>
 
 <div class="row section-row">
   <div class="col-md-3 d-flex align-items-center justify-content-center justify-content-md-start">
