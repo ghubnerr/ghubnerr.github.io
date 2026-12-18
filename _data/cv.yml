@@ -124,6 +124,13 @@
         - Co‑wrote and implemented a survey on state‑of‑the‑art attention mechanisms in JAX and Flax Linen.
         - Engineered neural attention modules for transformer models across multiple architectures.
         - Implemented KV‑caching optimizations for incremental attention at inference.
+    - title: Aura | PyTorch, CLIP, Rust, Generative Adversarial Networks, CNNs
+      institution:
+      year: Sep. 2024 – Present
+      description:
+        - Led 3 students in training a lightweight StyleGAN model for conditional video generation.
+        - Built a face detection and emotion recognition pipeline in PyTorch with sub‑second inference.
+        - Used CLIP‑aligned embeddings and WebRTC for real‑time avatar rendering.
     - title: Memora | Python, LangChain, IrisDB, Llama 3.1b, Flash
       institution:
       year: Sep. 2024
@@ -131,12 +138,25 @@
         - Co‑developed a memory management system in IrisDB for Alzheimer’s patients using RAG.
         - Used OpenCV and image‑to‑text processing with Qwen2‑VL to recognize people and items.
         - Orchestrated a Llama 3.1‑based personal assistant via LangChain and won Best Use of Generative AI at HackN’IT.
+    - title: Mimir | Go, Python, RAPIDS cuML, WeaviateDB
+      institution:
+      year: Sep. 2024
+      description:
+        - Built a conversational interface over accelerator‑based RAG and WeaviateDB for chat history rendering in Next.js.
+        - Won 1st place for ServiceNow’s challenge at University of Central Florida’s KnightHacks hackathon.
     - title: Project DARWIN | PyTorch, MuJoCo, Gymnasium
       institution:
       year: Sep. 2023 – Dec. 2023
       description:
         - Led a 6‑person team to create a project aimed at exploring OpenAI Gym, MuJoCo, and deep RL methods.
         - Trained Q‑learning, Deep Q‑Learning, and DDPG agents across Atari environments.
+    - title: Pots n’ Pans | Computer Vision, RoboFlow, Python, Next.js
+      institution:
+      year: Oct. 2023
+      description:
+        - Built a Next.js app that uses computer vision to infer ingredients from fridge photos.
+        - Deployed a YOLOv8 CNN under a serverless GPU architecture in RunPod and indexed 300k+ recipes.
+        - Won 1st place for sustainability at Georgia Tech’s Hack GT hackathon.
 
 - title: Technical Skills
   type: list

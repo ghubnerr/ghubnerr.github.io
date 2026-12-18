@@ -294,12 +294,35 @@
       "url": ""
     },
     {
+      "name": "Aura",
+      "summary": "Generative adversarial network and CLIP-based system for real-time emotion-aware avatars.",
+      "highlights": [
+        "Led a team of students to train a live, lightweight StyleGAN model for conditional video generation.",
+        "Built a face detection and emotion recognition pipeline with PyTorch achieving sub-second inference.",
+        "Aligned emotion embeddings with synthetic video frames using CLIP and integrated WebRTC for real-time IO."
+      ],
+      "startDate": "2024-09-01",
+      "endDate": "",
+      "url": ""
+    },
+    {
       "name": "Memora",
       "summary": "Memory management assistant for IrisBD for Alzheimer’s patients using RAG and multimodal LLMs.",
       "highlights": [
         "Co-developed a memory management system in IrisBD using retrieval-augmented generation.",
         "Used OpenCV and image-to-text processing with Qwen2-VL for recognizing people and objects.",
         "Leveraged LangChain to orchestrate multimodal interactions with a Llama 3.1-based assistant and won best generative AI project at HackN’IT."
+      ],
+      "startDate": "2024-09-01",
+      "endDate": "",
+      "url": ""
+    },
+    {
+      "name": "Mimir",
+      "summary": "Conversational RAG system for accelerator-based reinforcement learning agents using Weaviate.",
+      "highlights": [
+        "Built a chat system over accelerator-based RAG and WeaviateDB for experiment logging.",
+        "Integrated with ServiceNow’s challenge at University of Central Florida’s hackathon, KnightHacks."
       ],
       "startDate": "2024-09-01",
       "endDate": "",
@@ -315,6 +338,19 @@
       ],
       "startDate": "2023-09-01",
       "endDate": "2023-12-01",
+      "url": ""
+    },
+    {
+      "name": "Pots n’ Pans",
+      "summary": "Computer vision-powered recipe recommendation web app.",
+      "highlights": [
+        "Built a Next.js application that uses computer vision to infer ingredients from fridge images.",
+        "Deployed a YOLOv8 CNN model under a serverless GPU architecture in RunPod.",
+        "Indexed over 300,000 recipes and used image segmentation to query the database.",
+        "Won first place for sustainability at Georgia Tech’s Hack GT hackathon."
+      ],
+      "startDate": "2023-10-01",
+      "endDate": "",
       "url": ""
     },
     {
