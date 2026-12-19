@@ -110,7 +110,18 @@
         {%- endif -%}
         {% assign more_authors_show = '' %}
         {%- for author in entry.author_array offset: author_array_limit -%}
-          {% assign more_authors_show = more_authors_show | append: author.first | append: ' ' | append: author.last %}
+          {% assign author_is_self = false %}
+          {%- assign author_last_name = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
+          {% if site.scholar.last_name contains author_last_name %}
+            {% if site.scholar.first_name contains author.first %}
+              {% assign author_is_self = true %}
+            {% endif %}
+          {%- endif -%}
+          {% capture author_label %}{{ author.first }} {{ author.last }}{% endcapture %}
+          {% if author_is_self %}
+            {% capture author_label %}<em>{{ author.first }} {{ author.last }}</em>{% endcapture %}
+          {% endif %}
+          {% assign more_authors_show = more_authors_show | append: author_label %}
           {% unless forloop.last %}
             {% assign more_authors_show = more_authors_show | append: ', ' %}
           {% endunless %}
@@ -123,15 +134,20 @@
           onclick="
               var element = $(this);
               element.attr('title', '');
-              var more_authors_text = element.text() == '{{ more_authors_hide }}' ? '{{ more_authors_show }}' : '{{ more_authors_hide }}';
+              var expanding = element.text() == '{{ more_authors_hide }}';
+              var more_authors_text = expanding ? element.attr('data-authors-text') : '{{ more_authors_hide }}';
+              var more_authors_html = expanding ? element.attr('data-authors-html') : '{{ more_authors_hide }}';
               var cursorPosition = 0;
               var textAdder = setInterval(function(){
                 element.html(more_authors_text.substring(0, cursorPosition + 1));
                 if (++cursorPosition == more_authors_text.length){
                   clearInterval(textAdder);
+                  element.html(more_authors_html);
                 }
             }, '{{ site.more_authors_animation_delay }}');
           "
+          data-authors-text="{{ more_authors_show | strip_html | escape }}"
+          data-authors-html="{{ more_authors_show | escape }}"
         >
           {{- more_authors_hide -}}
         </span>
