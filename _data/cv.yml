@@ -67,7 +67,7 @@
 - title: Selected Publications
   type: list
   contents:
-    - "[1] SURGE: Sparse Update Routing via Gated Entropy for Efficient Active Distillation (Bhathal, Shen, Gabriel H. Lucchesi, Zhou, and Lakshmanan), NeurIPS MATH-AI Workshop, 2026. [OpenReview](https://openreview.net/forum?id=hmsv4r841w)"
+    - "[1] SURGE: Sparse Update Routing via Gated Entropy for Efficient Active Distillation (Bhathal, Shen, Gabriel H. Lucchesi, Zhou, and Lakshmanan), NeurIPS MATH AI Workshop, 2026. [OpenReview](https://openreview.net/forum?id=hmsv4r841w)"
     - "[2] Adapt, Merge, Validate: Zero-Replay Continual Learning for Multi-Policy Safety Classifiers (Naghichetty, Shivaprasad, Kulshreshtha, Shih, Mohanty, and Gabriel H. Lucchesi), NeurIPS CL4FMAgents Workshop, Oral, 2026. [NeurIPS](https://neurips.cc/virtual/2026/loc/sydney/170490)"
     - "[3] Heirloom: Carrying a Phone's Personalization Across Base-Model Generations (Chen, Ni, Dong, Zheng, Gabriel H. Lucchesi, and others), arXiv, 2026. [arXiv](https://arxiv.org/abs/2611.00650)"
     - "[4] From Signals to Semantics: A Survey on Time Series Explainability through a Human‑Cognitive Lens (with Zhuomin Chen, Gabriel H. Lucchesi, and others), under review at the Journal of the ACM (JACM), 2025. [TechRxiv](https://www.techrxiv.org/users/1011574/articles/1371688-from-signals-to-semantics-a-survey-on-time-series-explainability-through-a-human-cognitive-lens?commit=ee88b7ae4f6163e44d7e28e1342d7c6b36bb7ef6)"
