@@ -51,10 +51,10 @@ ninja.data = [{
           section: "News",},{id: "news-i-ve-returned-to-google-as-a-machine-learning-engineer-on-youtube",
           title: 'I’ve returned to Google as a Machine Learning Engineer on YouTube!',
           description: "",
-          section: "News",},{id: "news-our-paper-on-compute-efficient-on-policy-distillation-has-been-accepted-to-a-neurips-workshop",
-          title: 'Our paper on compute-efficient on-policy distillation has been accepted to a NeurIPS Workshop!...',
+          section: "News",},{id: "news-our-paper-on-compute-efficient-on-policy-distillation-has-been-accepted-to-the-neurips-math-ai-workshop",
+          title: 'Our paper on compute-efficient on-policy distillation has been accepted to the NeurIPS MATH-AI...',
           description: "",
-          section: "News",},{id: "news-our-paper-on-weight-merging-of-safety-classifiers-for-continual-learning-has-been-accepted-to-a-neurips-workshop-oral",
+          section: "News",},{id: "news-our-paper-on-weight-merging-of-safety-classifiers-for-continual-learning-has-been-accepted-to-the-neurips-cl4fmagents-workshop-oral",
           title: 'Our paper on weight-merging of safety classifiers for continual learning has been accepted...',
           description: "",
           section: "News",},{
